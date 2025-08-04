@@ -1,0 +1,30 @@
+{
+  "name": "seni-kode-website",
+  "version": "1.0.0",
+  "description": "Website company profile modern untuk Seni Kode - perusahaan web development",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "web-development",
+    "company-profile",
+    "responsive-design",
+    "modern-website",
+    "seni-kode"
+  ],
+  "author": "Seni Kode Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/senikode/company-profile.git"
+  },
+  "bugs": {
+    "url": "https://github.com/senikode/company-profile/issues"
+  },
+  "homepage": "https://senikode.com",
+  "devDependencies": {},
+  "dependencies": {}
+} 

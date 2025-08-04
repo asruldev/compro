@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seni Kode - Solusi Web Development Profesional</title>
+    <meta name="description" content="Seni Kode adalah perusahaan web development yang mengkhususkan diri dalam pembuatan website modern, responsif, dan berkualitas tinggi untuk bisnis Anda.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Seni Kode</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Layanan</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">Tentang</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Kontak</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Membuat Website yang 
+                    <span class="highlight">Mengubah Bisnis</span>
+                </h1>
+                <p class="hero-description">
+                    Seni Kode menghadirkan solusi web development terdepan dengan desain modern, 
+                    performa optimal, dan pengalaman pengguna yang luar biasa untuk mengembangkan 
+                    bisnis Anda di era digital.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Mulai Proyek</a>
+                    <a href="#portfolio" class="btn btn-secondary">Lihat Portfolio</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="code-animation">
+                    <div class="code-line">
+                        <span class="code-keyword">const</span> 
+                        <span class="code-variable">website</span> = 
+                        <span class="code-string">"Seni Kode"</span>;
+                    </div>
+                    <div class="code-line">
+                        <span class="code-keyword">function</span> 
+                        <span class="code-function">createAmazing</span>() {
+                    </div>
+                    <div class="code-line">
+                        &nbsp;&nbsp;<span class="code-keyword">return</span> 
+                        <span class="code-string">"Success!"</span>;
+                    </div>
+                    <div class="code-line">}</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Layanan Kami</h2>
+                <p>Solusi lengkap untuk kebutuhan digital bisnis Anda</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Website responsif dan modern dengan teknologi terbaru untuk memberikan pengalaman terbaik bagi pengguna Anda.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile-First Design</h3>
+                    <p>Desain yang mengutamakan pengalaman mobile dengan performa optimal di semua perangkat.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-Commerce</h3>
+                    <p>Platform toko online yang aman, mudah digunakan, dan terintegrasi dengan sistem pembayaran populer.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>SEO Optimization</h3>
+                    <p>Optimasi mesin pencari untuk meningkatkan visibilitas website Anda di Google dan mesin pencari lainnya.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Maintenance</h3>
+                    <p>Layanan pemeliharaan berkala untuk memastikan website tetap berjalan optimal dan aman.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Performance</h3>
+                    <p>Optimasi performa website untuk kecepatan loading yang maksimal dan pengalaman pengguna yang smooth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Portfolio Kami</h2>
+                <p>Beberapa proyek terbaik yang telah kami selesaikan</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=300&fit=crop&crop=center" alt="E-Commerce Website">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Toko Online Modern</h3>
+                        <p>Website e-commerce dengan desain modern dan fitur lengkap untuk bisnis retail</p>
+                        <div class="portfolio-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop&crop=center" alt="Corporate Website">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Website Perusahaan</h3>
+                        <p>Website corporate yang profesional dan informatif untuk perusahaan besar</p>
+                        <div class="portfolio-tech">
+                            <span>Vue.js</span>
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop&crop=center" alt="Landing Page">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Landing Page</h3>
+                        <p>Halaman landing yang mengoptimalkan konversi dan user experience</p>
+                        <div class="portfolio-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&h=300&fit=crop&crop=center" alt="Mobile App">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Mobile Application</h3>
+                        <p>Aplikasi mobile responsif dengan performa optimal dan UI/UX modern</p>
+                        <div class="portfolio-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>Redux</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center" alt="Dashboard">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Admin Dashboard</h3>
+                        <p>Dashboard admin yang intuitif dengan analitik dan manajemen data real-time</p>
+                        <div class="portfolio-tech">
+                            <span>Angular</span>
+                            <span>Express.js</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=400&h=300&fit=crop&crop=center" alt="Blog Website">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Blog & CMS</h3>
+                        <p>Website blog dengan content management system yang mudah digunakan</p>
+                        <div class="portfolio-tech">
+                            <span>Next.js</span>
+                            <span>Strapi</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Tentang Seni Kode</h2>
+                    <p>
+                        Seni Kode adalah perusahaan web development yang berkomitmen untuk menghadirkan 
+                        solusi digital terbaik bagi bisnis Anda. Dengan tim developer berpengalaman dan 
+                        passion terhadap teknologi terbaru, kami siap membantu mewujudkan visi digital 
+                        Anda menjadi kenyataan.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Proyek Selesai</p>
+                        </div>
+                        <div class="stat">
+                            <h3>30+</h3>
+                            <p>Klien Puas</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Tahun Pengalaman</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500&h=400&fit=crop&crop=center" alt="Tim Seni Kode">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hubungi Kami</h2>
+                <p>Siap untuk memulai proyek website Anda?</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>talkasrul@gmail.dev</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Telepon</h3>
+                            <p>+62 812-1175-2502</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Alamat</h3>
+                            <p>Jakarta, Indonesia</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" action="https://formspree.io/f/mpwlyqzp" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Nama Lengkap" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="Nomor Telepon/phone">
+                    </div>
+                    <div class="form-group">
+                        <select name="service" required>
+                            <option value="">Pilih Layanan</option>
+                            <option value="web-development">Web Development</option>
+                            <option value="e-commerce">E-Commerce</option>
+                            <option value="landing-page">Landing Page</option>
+                            <option value="maintenance">Maintenance</option>
+                            <option value="konsultasi">Konsultasi</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Deskripsi Proyek" rows="5" required></textarea>
+                    </div>
+                    
+                    <!-- Hidden fields for Formspree -->
+                    <input type="hidden" name="_subject" value="Pesan Baru dari Website Seni Kode">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="thank-you.html">
+                    
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Seni Kode</h3>
+                    <p>Solusi web development profesional untuk mengembangkan bisnis Anda di era digital.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/kode.seni/"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@kodeseni"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Layanan</h4>
+                    <ul>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">E-Commerce</a></li>
+                        <li><a href="#services">SEO Optimization</a></li>
+                        <li><a href="#services">Maintenance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Perusahaan</h4>
+                    <ul>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <p>Email: info@senikode.com</p>
+                    <p>Telepon: +62 812-3456-7890</p>
+                    <p>Alamat: Jakarta, Indonesia</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Seni Kode. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
